@@ -1,31 +1,34 @@
-import dotenv from 'dotenv';
-import { initializeSupabase } from './db/supabase.js';
-import express from 'express';
-import { findOrCreateClient } from './services/clients.service.js';
+import dotenv from 'dotenv'
+import express from 'express'
+import path from 'path'
+import { fileURLToPath } from 'url'
 
-dotenv.config({ path: '.env.local' });
-const supabase = initializeSupabase();
+dotenv.config({ path: '.env.local' })
 
-async function test() {
-  const userId = '2924d496-4b8f-4578-8792-d6c486b93c61'; // prends-en un depuis Supabase
+const __filename = fileURLToPath(import.meta.url)
+const __dirname = path.dirname(__filename)
 
-  const clientA = await findOrCreateClient(supabase, userId, 'Paul');
-  console.log('Client A:', clientA);
+const app = express()
+const PORT = process.env.PORT || 3000
 
-  const clientB = await findOrCreateClient(supabase, userId, 'Paul');
-  console.log('Client B:', clientB);
-}
+const publicDir = path.join(__dirname, '..', 'public')
+app.use(express.static(publicDir))
 
-const app = express();
-const PORT = process.env.PORT;
+app.get('/config.js', (req, res) => {
+  const raw = process.env.WHATSAPP_PHONE || ''
+  const phoneDigits = raw.replace(/\D/g, '')
+  const whatsappUrl = phoneDigits ? `https://wa.me/${phoneDigits}` : ''
 
+  res.type('application/javascript')
+  res.send(
+    `window.__WHATSCOMPTA__ = Object.freeze({ whatsappUrl: ${JSON.stringify(whatsappUrl)} });`
+  )
+})
 
 app.get('/', (req, res) => {
-  res.send('Hello Express');
-});
+  res.sendFile(path.join(publicDir, 'index.html'))
+})
 
-app.listen(PORT || 3000, () => {
-  console.log(`Server started on port ${PORT}`);
-});
-
-
+app.listen(PORT, () => {
+  console.log(`Landing page running on http://localhost:${PORT}`)
+})

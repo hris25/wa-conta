@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WhatsCompta — Comptabilité WhatsApp (Vocal + Texte)</title>
+    <meta name="description" content="WhatsCompta aide les commerçants à tenir la comptabilité de leur commerce sur WhatsApp, en texte ou en message vocal." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+
+  <body>
+    <div class="bg" aria-hidden="true"></div>
+
+    <header class="header">
+      <div class="container header__inner">
+        <div class="brand">
+          <div class="brand__mark">WC</div>
+          <div class="brand__text">
+            <div class="brand__name">WhatsCompta</div>
+            <div class="brand__tag">Comptabilité simple sur WhatsApp</div>
+          </div>
+        </div>
+
+        <a class="btn btn--ghost" href="#how">Comment ça marche</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero__grid">
+          <div class="hero__content">
+            <div class="badge">Fonctionnalité phare : <strong>le vocal</strong></div>
+            <h1>
+              Tiens la comptabilité de ton commerce
+              <span class="gradient">en parlant</span> sur WhatsApp.
+            </h1>
+            <p class="lead">
+              Envoie un message vocal ou un texte. WhatsCompta enregistre tes ventes, tes paiements,
+              calcule les soldes clients et te donne ton <strong>CA</strong> (total / aujourd'hui / mois).
+            </p>
+
+            <div class="cta">
+              <a class="btn btn--primary" href="#get-started">Commencer</a>
+              <a class="btn btn--secondary" href="#examples">Voir des exemples</a>
+            </div>
+
+            <div class="trust">
+              <div class="trust__item">
+                <div class="trust__kpi">Texte</div>
+                <div class="trust__label">ou vocal</div>
+              </div>
+              <div class="trust__item">
+                <div class="trust__kpi">Cash</div>
+                <div class="trust__label">ou crédit</div>
+              </div>
+              <div class="trust__item">
+                <div class="trust__kpi">CA</div>
+                <div class="trust__label">jour/mois/total</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero__card" id="examples">
+            <div class="card">
+              <div class="card__top">
+                <div class="card__title">Exemples (vocal ou texte)</div>
+                <div class="card__pill">WhatsApp</div>
+              </div>
+
+              <div class="chat">
+                <div class="msg msg--me">
+                  🎤 <span>"Mamadou a pris 3 sacs de riz à 5000f"</span>
+                </div>
+                <div class="msg msg--bot">
+                  ✅ Vente cash pour Mamadou — Montant : 15000 FCFA (payé).
+                </div>
+
+                <div class="msg msg--me">"J'ai vendu 4 pommes à 500f"</div>
+                <div class="msg msg--bot">✅ Vente comptoir — 2000 FCFA (payé).</div>
+
+                <div class="msg msg--me">"Fatou m'a versé 3000f"</div>
+                <div class="msg msg--bot">✅ Paiement de 3000 FCFA enregistré pour Fatou.</div>
+
+                <div class="msg msg--me">"Mon CA aujourd'hui"</div>
+                <div class="msg msg--bot">
+                  📒 Résumé de caisse — Aujourd'hui\n\n🧾 Ventes (CA) : X FCFA\n💵 Encaissements : Y FCFA\n📌 Solde clients (dettes) : Z FCFA
+                </div>
+              </div>
+
+              <div class="card__foot">
+                <div class="hint">Astuce : par défaut une vente = cash. Dis <strong>"à crédit"</strong> si ce n'est pas payé.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="how">
+        <div class="container">
+          <div class="section__head">
+            <h2>Comment ça marche</h2>
+            <p>Tu envoies. Le bot comprend. Il enregistre. Et il te répond clairement.</p>
+          </div>
+
+          <div class="grid3">
+            <div class="feature">
+              <div class="feature__icon">🎤</div>
+              <div class="feature__title">Parle ou écris</div>
+              <div class="feature__text">
+                Message vocal = transcription automatique. Message texte = traitement direct.
+              </div>
+            </div>
+
+            <div class="feature">
+              <div class="feature__icon">🧾</div>
+              <div class="feature__title">Ventes & dettes</div>
+              <div class="feature__text">
+                Le cash est automatique. Le crédit est pris en compte quand tu dis “à crédit” / “il me doit”.
+              </div>
+            </div>
+
+            <div class="feature">
+              <div class="feature__icon">📒</div>
+              <div class="feature__title">CA & caisse</div>
+              <div class="feature__text">
+                Demande ton total (toute période), aujourd'hui ou ce mois. La période est toujours affichée.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="get-started">
+        <div class="container">
+          <div class="panel">
+            <div class="panel__content">
+              <h2>Prêt à commencer ?</h2>
+              <p>
+                Lance le bot, scanne le QR code WhatsApp, puis envoie un message.
+                Le plus simple : envoie un <strong>vocal</strong>.
+              </p>
+              <div class="panel__actions">
+                <a class="btn btn--primary" id="open-whatsapp" href="#">Ouvrir WhatsApp</a>
+                <a class="btn btn--secondary" href="#examples">Exemples</a>
+              </div>
+            </div>
+            <div class="panel__note">
+              <div class="panel__noteTitle">Phrases utiles</div>
+              <ul class="list">
+                <li>"J'ai vendu 2 pains à 200f"</li>
+                <li>"Fatou a pris 1 sac à crédit"</li>
+                <li>"Solde de Fatou"</li>
+                <li>"Mon CA du mois"</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <div class="container footer__inner">
+          <div class="footer__left">© <span id="year"></span> WhatsCompta</div>
+          <div class="footer__right">Fait pour les commerçants — simple, rapide, vocal.</div>
+        </div>
+      </footer>
+    </main>
+
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+
+    <script src="/config.js"></script>
+    <script>
+      (function () {
+        const btn = document.getElementById('open-whatsapp')
+        const url = window.__WHATSCOMPTA__ && window.__WHATSCOMPTA__.whatsappUrl
+
+        if (url) {
+          btn.href = url
+          btn.target = '_blank'
+          btn.rel = 'noopener noreferrer'
+          return
+        }
+
+        btn.textContent = 'Configurer le numéro WhatsApp'
+        btn.href = '#'
+        btn.addEventListener('click', function (e) {
+          e.preventDefault()
+          alert('Ajoute WHATSAPP_PHONE dans .env.local (ex: 229XXXXXXXX) puis relance le serveur web.')
+        })
+      })()
+    </script>
+  </body>
+</html>
