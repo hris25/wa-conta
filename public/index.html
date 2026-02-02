@@ -3,11 +3,12 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>WhatsCompta — Comptabilité WhatsApp (Vocal + Texte)</title>
-    <meta name="description" content="WhatsCompta aide les commerçants à tenir la comptabilité de leur commerce sur WhatsApp, en texte ou en message vocal." />
+    <title>WhatsCompta — Comptabilité WhatsApp pour Commerçants Africains</title>
+    <meta name="description" content="WhatsCompta aide les commerçants africains à tenir la comptabilité de leur commerce sur WhatsApp, en texte ou en message vocal. Gratuit et simple." />
+    <meta name="keywords" content="comptabilité, commerce, WhatsApp, Afrique, vocal, gestion, ventes, crédit" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="/styles.css" />
   </head>
 
@@ -17,143 +18,277 @@
     <header class="header">
       <div class="container header__inner">
         <div class="brand">
-          <div class="brand__mark">WC</div>
+          <div class="brand__mark">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+            </svg>
+          </div>
           <div class="brand__text">
             <div class="brand__name">WhatsCompta</div>
-            <div class="brand__tag">Comptabilité simple sur WhatsApp</div>
+            <div class="brand__tag">Ta comptabilité sur WhatsApp</div>
           </div>
         </div>
 
-        <a class="btn btn--ghost" href="#how">Comment ça marche</a>
+        <nav class="nav">
+          <a class="nav__link" href="#problems">Problèmes</a>
+          <a class="nav__link" href="#how">Comment ça marche</a>
+          <a class="btn btn--whatsapp btn--sm" id="header-whatsapp" href="#">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Essayer maintenant
+          </a>
+        </nav>
       </div>
     </header>
 
     <main>
+      <!-- HERO -->
       <section class="hero">
         <div class="container hero__grid">
           <div class="hero__content">
-            <div class="badge">Fonctionnalité phare : <strong>le vocal</strong></div>
-            <h1>
-              Tiens la comptabilité de ton commerce
+            <div class="badge animate-in">
+              <span class="badge__dot"></span>
+              100% Gratuit • Vocal & Texte
+            </div>
+            <h1 class="animate-in">
+              Fini le cahier.<br/>
+              Gère ton commerce<br/>
               <span class="gradient">en parlant</span> sur WhatsApp.
             </h1>
-            <p class="lead">
-              Envoie un message vocal ou un texte. WhatsCompta enregistre tes ventes, tes paiements,
-              calcule les soldes clients et te donne ton <strong>CA</strong> (total / aujourd'hui / mois).
+            <p class="lead animate-in">
+              Tu vends ? Tu dis <em>"Mamadou a pris 3 sacs de riz à 5000f"</em>.<br/>
+              WhatsCompta enregistre tout : ventes, crédits, paiements, et ton CA.
             </p>
 
-            <div class="cta">
-              <a class="btn btn--primary" href="#get-started">Commencer</a>
-              <a class="btn btn--secondary" href="#examples">Voir des exemples</a>
+            <div class="cta animate-in">
+              <a class="btn btn--whatsapp btn--lg" id="hero-whatsapp" href="#">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                Commencer sur WhatsApp
+              </a>
+              <a class="btn btn--secondary" href="#examples">Voir la démo</a>
             </div>
 
-            <div class="trust">
-              <div class="trust__item">
-                <div class="trust__kpi">Texte</div>
-                <div class="trust__label">ou vocal</div>
+            <div class="stats animate-in">
+              <div class="stat">
+                <div class="stat__icon">🎤</div>
+                <div class="stat__text"><strong>Vocal</strong><br/>Parle naturellement</div>
               </div>
-              <div class="trust__item">
-                <div class="trust__kpi">Cash</div>
-                <div class="trust__label">ou crédit</div>
+              <div class="stat">
+                <div class="stat__icon">⚡</div>
+                <div class="stat__text"><strong>Instantané</strong><br/>Réponse immédiate</div>
               </div>
-              <div class="trust__item">
-                <div class="trust__kpi">CA</div>
-                <div class="trust__label">jour/mois/total</div>
+              <div class="stat">
+                <div class="stat__icon">📊</div>
+                <div class="stat__text"><strong>CA en temps réel</strong><br/>Jour / Mois / Total</div>
               </div>
             </div>
           </div>
 
-          <div class="hero__card" id="examples">
-            <div class="card">
-              <div class="card__top">
-                <div class="card__title">Exemples (vocal ou texte)</div>
-                <div class="card__pill">WhatsApp</div>
+          <div class="hero__phone" id="examples">
+            <div class="phone">
+              <div class="phone__notch"></div>
+              <div class="phone__header">
+                <div class="phone__avatar">WC</div>
+                <div class="phone__info">
+                  <div class="phone__name">WhatsCompta</div>
+                  <div class="phone__status">en ligne</div>
+                </div>
               </div>
-
-              <div class="chat">
+              <div class="phone__chat">
                 <div class="msg msg--me">
-                  🎤 <span>"Mamadou a pris 3 sacs de riz à 5000f"</span>
+                  <span class="msg__icon">🎤</span>
+                  "Mamadou a pris 3 sacs de riz à 5000f"
                 </div>
                 <div class="msg msg--bot">
-                  ✅ Vente cash pour Mamadou — Montant : 15000 FCFA (payé).
+                  ✅ <strong>Vente cash</strong> pour Mamadou<br/>
+                  Montant : <strong>15 000 FCFA</strong> (payé)
                 </div>
 
-                <div class="msg msg--me">"J'ai vendu 4 pommes à 500f"</div>
-                <div class="msg msg--bot">✅ Vente comptoir — 2000 FCFA (payé).</div>
-
-                <div class="msg msg--me">"Fatou m'a versé 3000f"</div>
-                <div class="msg msg--bot">✅ Paiement de 3000 FCFA enregistré pour Fatou.</div>
+                <div class="msg msg--me">"Fatou me doit 2 sacs de ciment"</div>
+                <div class="msg msg--bot">
+                  🧾 <strong>Vente à crédit</strong> pour Fatou<br/>
+                  ⚠️ Fatou te doit <strong>20 000 FCFA</strong>
+                </div>
 
                 <div class="msg msg--me">"Mon CA aujourd'hui"</div>
                 <div class="msg msg--bot">
-                  📒 Résumé de caisse — Aujourd'hui\n\n🧾 Ventes (CA) : X FCFA\n💵 Encaissements : Y FCFA\n📌 Solde clients (dettes) : Z FCFA
+                  📒 <strong>Résumé — Aujourd'hui</strong><br/><br/>
+                  🧾 Ventes : <strong>85 000 FCFA</strong><br/>
+                  💵 Encaissé : <strong>65 000 FCFA</strong><br/>
+                  📌 Dettes clients : <strong>20 000 FCFA</strong>
                 </div>
               </div>
-
-              <div class="card__foot">
-                <div class="hint">Astuce : par défaut une vente = cash. Dis <strong>"à crédit"</strong> si ce n'est pas payé.</div>
-              </div>
             </div>
           </div>
         </div>
       </section>
 
+      <!-- PROBLÈMES -->
+      <section class="section section--dark" id="problems">
+        <div class="container">
+          <div class="section__head section__head--center">
+            <div class="section__badge">Le problème</div>
+            <h2>Tu perds de l'argent sans le savoir</h2>
+            <p>Beaucoup de commerçants perdent jusqu'à <strong>20%</strong> de leur chiffre d'affaires à cause d'une mauvaise gestion.</p>
+          </div>
+
+          <div class="problems">
+            <div class="problem">
+              <div class="problem__icon">📓</div>
+              <div class="problem__title">Le cahier se perd</div>
+              <div class="problem__text">Tu notes dans un cahier... qui finit mouillé, perdu, ou illisible. Et tu oublies des ventes.</div>
+            </div>
+            <div class="problem">
+              <div class="problem__icon">🧠</div>
+              <div class="problem__title">Tu oublies les crédits</div>
+              <div class="problem__text">"Il me devait combien déjà ?" — Tu perds de l'argent parce que tu oublies qui te doit quoi.</div>
+            </div>
+            <div class="problem">
+              <div class="problem__icon">🤷</div>
+              <div class="problem__title">Tu ne connais pas ton CA</div>
+              <div class="problem__text">Fin du mois : tu ne sais pas si tu as gagné ou perdu. Tu navigues à l'aveugle.</div>
+            </div>
+            <div class="problem">
+              <div class="problem__icon">⏰</div>
+              <div class="problem__title">Pas le temps</div>
+              <div class="problem__text">Entre les clients, la famille et la fatigue... qui a le temps de faire de la comptabilité ?</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SOLUTION -->
       <section class="section" id="how">
         <div class="container">
-          <div class="section__head">
-            <h2>Comment ça marche</h2>
-            <p>Tu envoies. Le bot comprend. Il enregistre. Et il te répond clairement.</p>
+          <div class="section__head section__head--center">
+            <div class="section__badge">La solution</div>
+            <h2>Parle. C'est tout.</h2>
+            <p>WhatsCompta comprend ce que tu dis et enregistre automatiquement.</p>
           </div>
 
-          <div class="grid3">
+          <div class="steps">
+            <div class="step">
+              <div class="step__number">1</div>
+              <div class="step__icon">💬</div>
+              <div class="step__title">Tu parles ou tu écris</div>
+              <div class="step__text">Envoie un message vocal ou texte sur WhatsApp. Comme tu parles à un ami.</div>
+            </div>
+            <div class="step__arrow">→</div>
+            <div class="step">
+              <div class="step__number">2</div>
+              <div class="step__icon">🤖</div>
+              <div class="step__title">Le bot comprend</div>
+              <div class="step__text">L'IA analyse ton message et extrait : client, produit, montant, cash ou crédit.</div>
+            </div>
+            <div class="step__arrow">→</div>
+            <div class="step">
+              <div class="step__number">3</div>
+              <div class="step__icon">✅</div>
+              <div class="step__title">C'est enregistré</div>
+              <div class="step__text">Tu reçois une confirmation immédiate. Tes données sont sauvegardées.</div>
+            </div>
+          </div>
+
+          <div class="features">
             <div class="feature">
               <div class="feature__icon">🎤</div>
-              <div class="feature__title">Parle ou écris</div>
-              <div class="feature__text">
-                Message vocal = transcription automatique. Message texte = traitement direct.
-              </div>
+              <div class="feature__title">Message vocal</div>
+              <div class="feature__text">Parle naturellement. Le bot transcrit et comprend automatiquement.</div>
             </div>
-
             <div class="feature">
               <div class="feature__icon">🧾</div>
-              <div class="feature__title">Ventes & dettes</div>
-              <div class="feature__text">
-                Le cash est automatique. Le crédit est pris en compte quand tu dis “à crédit” / “il me doit”.
-              </div>
+              <div class="feature__title">Ventes cash & crédit</div>
+              <div class="feature__text">Dis "à crédit" ou "il me doit" et le bot sait que ce n'est pas payé.</div>
             </div>
-
             <div class="feature">
-              <div class="feature__icon">📒</div>
-              <div class="feature__title">CA & caisse</div>
-              <div class="feature__text">
-                Demande ton total (toute période), aujourd'hui ou ce mois. La période est toujours affichée.
-              </div>
+              <div class="feature__icon">💰</div>
+              <div class="feature__title">Suivi des paiements</div>
+              <div class="feature__text">"Fatou m'a versé 3000f" — Le bot met à jour sa dette automatiquement.</div>
+            </div>
+            <div class="feature">
+              <div class="feature__icon">📊</div>
+              <div class="feature__title">CA instantané</div>
+              <div class="feature__text">"Mon CA du mois" — Tu as ton total immédiatement.</div>
+            </div>
+            <div class="feature">
+              <div class="feature__icon">👥</div>
+              <div class="feature__title">Solde clients</div>
+              <div class="feature__text">"Combien me doit Mamadou ?" — Tu sais exactement.</div>
+            </div>
+            <div class="feature">
+              <div class="feature__icon">🏪</div>
+              <div class="feature__title">Vente comptoir</div>
+              <div class="feature__text">Pas de nom de client ? Pas de problème. "J'ai vendu 4 pains" fonctionne.</div>
             </div>
           </div>
         </div>
       </section>
 
-      <section class="section" id="get-started">
+      <!-- EXEMPLES -->
+      <section class="section section--dark" id="examples-list">
         <div class="container">
-          <div class="panel">
-            <div class="panel__content">
-              <h2>Prêt à commencer ?</h2>
-              <p>
-                Lance le bot, scanne le QR code WhatsApp, puis envoie un message.
-                Le plus simple : envoie un <strong>vocal</strong>.
-              </p>
-              <div class="panel__actions">
-                <a class="btn btn--primary" id="open-whatsapp" href="#">Ouvrir WhatsApp</a>
-                <a class="btn btn--secondary" href="#examples">Exemples</a>
-              </div>
+          <div class="section__head section__head--center">
+            <div class="section__badge">Exemples</div>
+            <h2>Voici comment parler au bot</h2>
+            <p>Tu peux dire ces phrases en vocal ou les écrire. Le bot comprend tout.</p>
+          </div>
+
+          <div class="examples-grid">
+            <div class="example-card">
+              <div class="example-card__label">Vente cash</div>
+              <div class="example-card__phrase">"Mamadou a acheté 2 sacs de riz à 5000f"</div>
+              <div class="example-card__result">→ Enregistre 10 000 FCFA payé par Mamadou</div>
             </div>
-            <div class="panel__note">
-              <div class="panel__noteTitle">Phrases utiles</div>
-              <ul class="list">
-                <li>"J'ai vendu 2 pains à 200f"</li>
-                <li>"Fatou a pris 1 sac à crédit"</li>
-                <li>"Solde de Fatou"</li>
-                <li>"Mon CA du mois"</li>
+            <div class="example-card">
+              <div class="example-card__label">Vente à crédit</div>
+              <div class="example-card__phrase">"Fatou a pris 3 pains à crédit"</div>
+              <div class="example-card__result">→ Enregistre + ajoute à la dette de Fatou</div>
+            </div>
+            <div class="example-card">
+              <div class="example-card__label">Paiement reçu</div>
+              <div class="example-card__phrase">"Paul m'a versé 2000f"</div>
+              <div class="example-card__result">→ Réduit la dette de Paul de 2000 FCFA</div>
+            </div>
+            <div class="example-card">
+              <div class="example-card__label">Solde client</div>
+              <div class="example-card__phrase">"Combien me doit Fatou ?"</div>
+              <div class="example-card__result">→ Affiche le total des dettes de Fatou</div>
+            </div>
+            <div class="example-card">
+              <div class="example-card__label">CA du jour</div>
+              <div class="example-card__phrase">"Mon chiffre d'affaires aujourd'hui"</div>
+              <div class="example-card__result">→ Affiche ventes, encaissements, dettes</div>
+            </div>
+            <div class="example-card">
+              <div class="example-card__label">Vente anonyme</div>
+              <div class="example-card__phrase">"J'ai vendu 4 beignets à 500f"</div>
+              <div class="example-card__result">→ Enregistre sans nom (vente comptoir)</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA FINAL -->
+      <section class="section section--cta" id="get-started">
+        <div class="container">
+          <div class="cta-box">
+            <div class="cta-box__content">
+              <h2>Prêt à simplifier ta comptabilité ?</h2>
+              <p>
+                Envoie ton premier message vocal maintenant.<br/>
+                C'est <strong>gratuit</strong> et ça prend <strong>10 secondes</strong>.
+              </p>
+              <a class="btn btn--whatsapp btn--xl" id="cta-whatsapp" href="#">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                Ouvrir WhatsApp
+              </a>
+              <div class="cta-box__hint">Envoie "Bonjour" pour commencer</div>
+            </div>
+            <div class="cta-box__examples">
+              <div class="cta-box__title">Phrases pour commencer :</div>
+              <ul>
+                <li>🎤 "Bonjour"</li>
+                <li>🎤 "J'ai vendu 2 pains à 200f"</li>
+                <li>🎤 "Mon CA"</li>
               </ul>
             </div>
           </div>
@@ -162,8 +297,16 @@
 
       <footer class="footer">
         <div class="container footer__inner">
-          <div class="footer__left">© <span id="year"></span> WhatsCompta</div>
-          <div class="footer__right">Fait pour les commerçants — simple, rapide, vocal.</div>
+          <div class="footer__brand">
+            <div class="brand__mark brand__mark--sm">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+              </svg>
+            </div>
+            <span>WhatsCompta</span>
+          </div>
+          <div class="footer__text">Fait avec ❤️ pour les commerçants africains</div>
+          <div class="footer__copy">© <span id="year"></span></div>
         </div>
       </footer>
     </main>
@@ -175,21 +318,23 @@
     <script src="/config.js"></script>
     <script>
       (function () {
-        const btn = document.getElementById('open-whatsapp')
+        const btns = ['header-whatsapp', 'hero-whatsapp', 'cta-whatsapp']
         const url = window.__WHATSCOMPTA__ && window.__WHATSCOMPTA__.whatsappUrl
 
-        if (url) {
-          btn.href = url
-          btn.target = '_blank'
-          btn.rel = 'noopener noreferrer'
-          return
-        }
+        btns.forEach(function(id) {
+          const btn = document.getElementById(id)
+          if (!btn) return
 
-        btn.textContent = 'Configurer le numéro WhatsApp'
-        btn.href = '#'
-        btn.addEventListener('click', function (e) {
-          e.preventDefault()
-          alert('Ajoute WHATSAPP_PHONE dans .env.local (ex: 229XXXXXXXX) puis relance le serveur web.')
+          if (url) {
+            btn.href = url
+            btn.target = '_blank'
+            btn.rel = 'noopener noreferrer'
+          } else {
+            btn.addEventListener('click', function (e) {
+              e.preventDefault()
+              alert('WhatsCompta sera bientôt disponible ! Contactez-nous pour être parmi les premiers.')
+            })
+          }
         })
       })()
     </script>
